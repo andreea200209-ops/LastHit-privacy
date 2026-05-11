@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — LastHit</title>
-<meta name="description" content="Privacy policy for LastHit, a quit-vaping iOS app.">
+<meta name="description" content="Privacy policy and subscription terms for LastHit, a quit-vaping iOS app.">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -109,6 +109,44 @@ a:hover { border-bottom-color: var(--primary); }
 }
 .tldr p { color: var(--ink); font-size: 15px; }
 .tldr p:last-child { margin-bottom: 0; }
+.plans {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 8px 0;
+  margin: 20px 0;
+  overflow: hidden;
+}
+.plan-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--line);
+}
+.plan-row:last-child { border-bottom: none; }
+.plan-name {
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 15px;
+}
+.plan-desc {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 2px;
+}
+.plan-price {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: 22px;
+  color: var(--gold);
+  letter-spacing: -0.01em;
+}
+.plan-price small {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
 footer {
   margin-top: 80px;
   padding-top: 32px;
@@ -119,10 +157,35 @@ footer {
 }
 footer a { color: var(--muted); border-bottom: none; }
 footer a:hover { color: var(--ink-soft); }
+.toc {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 24px;
+  margin: 24px 0 48px;
+}
+.toc-title {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.toc a {
+  display: block;
+  padding: 4px 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+  border-bottom: none;
+}
+.toc a:hover { color: var(--primary); }
 @media (max-width: 600px) {
   .container { padding: 48px 20px 80px; }
   h1 { font-size: 40px; }
   h2 { font-size: 24px; }
+  .plan-row { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .plan-price { font-size: 20px; }
 }
 </style>
 </head>
@@ -131,8 +194,8 @@ footer a:hover { color: var(--ink-soft); }
 
 <header>
   <div class="eyebrow">LastHit</div>
-  <h1>Privacy Policy</h1>
-  <p class="subtitle">How LastHit handles your data — in plain language.</p>
+  <h1>Privacy Policy &<br>Subscription Terms</h1>
+  <p class="subtitle">How LastHit handles your data and your subscription — in plain language.</p>
   <div class="updated">Last updated: May 11, 2026 · Effective immediately</div>
 </header>
 
@@ -141,11 +204,27 @@ footer a:hover { color: var(--ink-soft); }
   <p><strong>Your data stays on your phone.</strong> LastHit does not collect, store, or transmit your personal information to any server. We do not use analytics, advertising, or tracking. We do not have user accounts. The only data that ever leaves your device is your subscription receipt sent to Apple, and an anonymous purchase event sent to RevenueCat so your subscription works across reinstalls.</p>
 </div>
 
-<h2>1. Who we are</h2>
-<p>LastHit ("the app", "we", "us") is an iOS application designed to help people quit vaping. This Privacy Policy explains what data the app handles and what it does not.</p>
+<div class="toc">
+  <div class="toc-title">Contents</div>
+  <a href="#who">1. Who we are</a>
+  <a href="#what">2. What we collect</a>
+  <a href="#subs">3. Subscriptions, pricing, and billing</a>
+  <a href="#icloud">4. iCloud sync</a>
+  <a href="#children">5. Children's privacy</a>
+  <a href="#rights">6. Your rights and choices</a>
+  <a href="#retention">7. Data retention</a>
+  <a href="#security">8. Security</a>
+  <a href="#thirdparty">9. Third-party services</a>
+  <a href="#international">10. International users</a>
+  <a href="#changes">11. Changes to this policy</a>
+  <a href="#contact">12. Contact</a>
+</div>
+
+<h2 id="who">1. Who we are</h2>
+<p>LastHit ("the app", "we", "us") is an iOS application designed to help people quit vaping. This Privacy Policy explains what data the app handles and what it does not, and what terms apply to optional subscriptions.</p>
 <p>This policy applies to the LastHit iOS app distributed via the Apple App Store. If you contact us by email, that email is governed by this policy too.</p>
 
-<h2>2. What we collect</h2>
+<h2 id="what">2. What we collect</h2>
 
 <h3>Information you provide in the app</h3>
 <p>During onboarding and use, you enter information about your vaping habits, goals, and check-ins. This includes:</p>
@@ -173,43 +252,86 @@ footer a:hover { color: var(--ink-soft); }
   <li>We do not track you across apps or websites.</li>
 </ul>
 
-<h2>3. Subscription and purchase data</h2>
-<p>LastHit offers optional in-app purchases (weekly, annual, and lifetime). When you subscribe or purchase:</p>
+<h2 id="subs">3. Subscriptions, pricing, and billing</h2>
+
+<p>LastHit is free to download. The app's core features work without a subscription. LastHit Pro is an optional upgrade that unlocks additional features and supports the development of the app.</p>
+
+<h3>Available plans</h3>
+
+<div class="plans">
+  <div class="plan-row">
+    <div>
+      <div class="plan-name">Weekly</div>
+      <div class="plan-desc">Auto-renewing subscription, billed weekly. Cancel anytime.</div>
+    </div>
+    <div class="plan-price">$4.99 <small>/ week</small></div>
+  </div>
+  <div class="plan-row">
+    <div>
+      <div class="plan-name">Annual</div>
+      <div class="plan-desc">Auto-renewing subscription, billed once per year. Equivalent to about $3.33/month.</div>
+    </div>
+    <div class="plan-price">$39.99 <small>/ year</small></div>
+  </div>
+  <div class="plan-row">
+    <div>
+      <div class="plan-name">Lifetime</div>
+      <div class="plan-desc">One-time purchase. Includes a 3-day free trial. After the trial, you are charged once and own LastHit Pro forever — no further billing.</div>
+    </div>
+    <div class="plan-price">$89.00 <small>once</small></div>
+  </div>
+</div>
+
+<p><strong>Prices are listed in U.S. dollars.</strong> Final prices in your country may vary based on Apple's regional pricing matrix and applicable taxes. The exact price you will be charged is always shown on the App Store confirmation screen before you complete a purchase.</p>
+
+<h3>The 3-day free trial (Lifetime plan only)</h3>
+<p>The Lifetime plan offers a 3-day free trial. During the trial, you have full access to LastHit Pro features at no cost. If you complete the purchase at any time during or after the trial, you are charged $89.00 once. If you do not complete the purchase, your trial simply ends and you continue using LastHit on the free tier. No charge is made automatically when the trial ends. No credit card or payment information is required to start the trial.</p>
+<p>The trial is implemented using iCloud Key-Value Storage so that reinstalling the app does not reset it. The trial is associated with your Apple ID and is one-time per user.</p>
+
+<h3>Auto-renewal (Weekly and Annual plans)</h3>
+<p>Weekly and Annual plans are auto-renewing subscriptions:</p>
+<ul>
+  <li>Payment is charged to your Apple ID account at confirmation of purchase.</li>
+  <li>The subscription automatically renews unless it is canceled at least 24 hours before the end of the current period.</li>
+  <li>Your account is charged for renewal within 24 hours prior to the end of the current period.</li>
+  <li>You can manage and cancel subscriptions by going to your iPhone Settings → Apple ID → Subscriptions, or by visiting the App Store and tapping your profile.</li>
+  <li>Any unused portion of a free trial period (where offered) is forfeited when you purchase a subscription.</li>
+</ul>
+
+<h3>Cancellation and refunds</h3>
+<p>You can cancel an auto-renewing subscription at any time. Cancellation takes effect at the end of the current billing period — you keep Pro access until then, but you will not be charged again.</p>
+<p>The Lifetime plan is a one-time purchase and is not refundable through us. Refund requests for any in-app purchase are handled directly by Apple. You can request a refund at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+
+<h3>How purchases are processed</h3>
 <ul>
   <li>Your purchase is processed by <strong>Apple</strong> through the App Store. Apple receives your payment information; we do not. See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</li>
   <li>To unlock Pro features across devices and reinstalls, we use <strong>RevenueCat</strong>, a subscription management service. RevenueCat receives anonymous purchase events and an anonymous user identifier generated by their SDK. RevenueCat does not receive your name, email, or any personal vaping data. See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's Privacy Policy</a>.</li>
   <li>If you tap "Restore Purchases" in Settings, the app asks Apple to verify your past purchases and updates your Pro status accordingly. No additional data leaves your device.</li>
 </ul>
 
-<h3>The 3-day free trial</h3>
-<p>The optional 3-day free trial on the Lifetime plan is implemented in the app using <strong>iCloud Key-Value Storage</strong>. A single timestamp (when you started the trial) is stored in your iCloud account so that reinstalling the app does not reset the trial. This timestamp is associated with your Apple ID and is accessible only by LastHit. We never see this value.</p>
-
-<h2>4. iCloud sync</h2>
+<h2 id="icloud">4. iCloud sync</h2>
 <p>LastHit uses Apple's iCloud Key-Value Storage to remember your trial start date across reinstalls. This data is stored in your iCloud account, fully encrypted by Apple, and accessible only to the LastHit app on devices signed into your Apple ID.</p>
 <p>We do <strong>not</strong> sync your vaping logs, mood entries, reflections, or profile to iCloud or anywhere else. If you delete the app, that data is gone. We do not back it up. We cannot recover it.</p>
 
-<h2>5. Children's privacy</h2>
+<h2 id="children">5. Children's privacy</h2>
 <p>LastHit is intended for adults. We do not knowingly collect data from anyone under 18. Our onboarding asks for age but does not verify it. If you believe a minor has used the app and you'd like that data removed, the user can wipe all data from Settings → Wipe all data. Because data is stored locally, this is immediate and complete.</p>
 
-<h2>6. Your rights and choices</h2>
+<h2 id="rights">6. Your rights and choices</h2>
 
 <h3>Access and deletion</h3>
 <p>All your data lives on your device. To <strong>access</strong> it, open the app — every screen shows your data. To <strong>delete</strong> all of it permanently, open Settings → Wipe all data, or uninstall the app. There is no server-side copy to delete because there is no server.</p>
 
-<h3>Subscription cancellation</h3>
+<h3>Subscription management</h3>
 <p>You can cancel your subscription anytime from your iPhone Settings → Apple ID → Subscriptions. Cancellation takes effect at the end of your current billing period.</p>
 
-<h3>Trial cancellation</h3>
-<p>The Lifetime trial is automatic — if you do not purchase before the 3 days end, you simply stop having Pro access. No charge is made and no action is required.</p>
-
-<h2>7. Data retention</h2>
+<h2 id="retention">7. Data retention</h2>
 <p>Local data is retained on your device until you delete it (via Settings → Wipe all data, or by uninstalling the app). RevenueCat retains anonymous subscription records for its own service operation; see their privacy policy linked above. Apple retains purchase records per its own policy.</p>
 
-<h2>8. Security</h2>
+<h2 id="security">8. Security</h2>
 <p>Because LastHit stores data locally on your iPhone, the security of your data depends on the security of your device. We recommend using a passcode, Face ID or Touch ID, and keeping iOS up to date.</p>
 <p>When data transits to RevenueCat (purchase events only), it is sent over HTTPS / TLS 1.2 or higher.</p>
 
-<h2>9. Third-party services</h2>
+<h2 id="thirdparty">9. Third-party services</h2>
 <p>LastHit uses these third-party services, and only these:</p>
 <ul>
   <li><strong>Apple</strong> — App Store distribution, in-app purchase processing, iCloud Key-Value Storage. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
@@ -217,7 +339,7 @@ footer a:hover { color: var(--ink-soft); }
 </ul>
 <p>The app does not contain Google, Facebook/Meta, X, TikTok, or any other social or advertising SDKs.</p>
 
-<h2>10. International users</h2>
+<h2 id="international">10. International users</h2>
 <p>LastHit is available worldwide via the App Store. Because we do not collect or process personal data on our servers, there is no international data transfer to disclose. Apple and RevenueCat handle their own compliance with GDPR, CCPA, and other regulations under their respective policies.</p>
 
 <h3>GDPR (European users)</h3>
@@ -226,11 +348,11 @@ footer a:hover { color: var(--ink-soft); }
 <h3>CCPA (California users)</h3>
 <p>Under the California Consumer Privacy Act, we confirm: we do not sell your personal information. We do not share it for cross-context behavioral advertising. We do not collect it on a server in the first place.</p>
 
-<h2>11. Changes to this policy</h2>
-<p>If we change this policy, we will update the "Last updated" date at the top and, if the changes are material, we will display a notice in the app. Continued use of the app after a change means you accept the updated policy.</p>
+<h2 id="changes">11. Changes to this policy</h2>
+<p>If we change this policy or our subscription pricing, we will update the "Last updated" date at the top. Material changes (including price increases) will be communicated in advance through the app and, where required by law, through Apple's standard subscription change notifications. Continued use of the app after a change means you accept the updated terms.</p>
 
-<h2>12. Contact</h2>
-<p>If you have questions about this Privacy Policy or about how LastHit handles your data, email us at: <a href="mailto:andreealuca0107@gmail.com">andreealuca0107@gmail.com</a></p>
+<h2 id="contact">12. Contact</h2>
+<p>If you have questions about this Privacy Policy, the subscription terms, or about how LastHit handles your data, email us at: <a href="mailto:andreealuca0107@gmail.com">andreealuca0107@gmail.com</a></p>
 
 <div class="callout">
   <p><strong>One more time, for emphasis:</strong> LastHit is built so that we never see your data. Not your puffs, not your mood, not your reasons, not your name. The whole point is that quitting nicotine is personal — we built it that way on purpose.</p>
@@ -238,7 +360,6 @@ footer a:hover { color: var(--ink-soft); }
 
 <footer>
   <p>© 2026 LastHit. Built with care.</p>
-  <p style="margin-top: 8px;"><a href="../">← Back to app</a></p>
 </footer>
 
 </div>
